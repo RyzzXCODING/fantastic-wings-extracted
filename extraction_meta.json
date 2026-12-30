@@ -1,0 +1,24 @@
+{
+  "source_repo": "https://github.com/Fuzss/fantastic-wings",
+  "branch": "26.4.x",
+  "commit": "b87bcd968773041aaf95c8c34e292039411ecfa5",
+  "mod_version": "26.4.2",
+  "assets_license": "MIT (see LICENSE-ASSETS.md, Copyright (c) 2018 Paul Fulham)",
+  "wing_textures": [
+    "angel.png",
+    "bat.png",
+    "blue_butterfly.png",
+    "dragon.png",
+    "evil.png",
+    "fairy.png",
+    "fire.png",
+    "metallic.png",
+    "monarch_butterfly.png",
+    "parrot.png",
+    "slime.png"
+  ],
+  "models_exported": [
+    "models/avian_wings.obj",
+    "models/insectoid_wings.obj"
+  ]
+}

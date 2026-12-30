@@ -1,0 +1,527 @@
+{
+  "source": "Fuzss/fantastic-wings branch 26.4.x",
+  "models": {
+    "avian": {
+      "texture_size": [
+        64,
+        64
+      ],
+      "bones": 4,
+      "feathers": 4,
+      "parts": [
+        {
+          "name": "left_coracoid",
+          "parent": null,
+          "offset": [
+            1.5,
+            5.5,
+            2.5
+          ],
+          "flat": false,
+          "cubes": [
+            {
+              "texOffs": [
+                0,
+                28
+              ],
+              "origin": [
+                0.0,
+                -1.5,
+                -1.5
+              ],
+              "size": [
+                5.0,
+                3.0,
+                3.0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "right_coracoid",
+          "parent": null,
+          "offset": [
+            -1.5,
+            5.5,
+            2.5
+          ],
+          "flat": false,
+          "cubes": [
+            {
+              "texOffs": [
+                0,
+                34
+              ],
+              "origin": [
+                -5.0,
+                -1.5,
+                -1.5
+              ],
+              "size": [
+                5.0,
+                3.0,
+                3.0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "left_humerus",
+          "parent": "left_coracoid",
+          "offset": [
+            4.7,
+            -0.6,
+            0.1
+          ],
+          "flat": false,
+          "cubes": [
+            {
+              "texOffs": [
+                0,
+                0
+              ],
+              "origin": [
+                -0.1,
+                -1.1,
+                -2.0
+              ],
+              "size": [
+                7.0,
+                3.0,
+                4.0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "right_humerus",
+          "parent": "right_coracoid",
+          "offset": [
+            -4.7,
+            -0.6,
+            0.1
+          ],
+          "flat": false,
+          "cubes": [
+            {
+              "texOffs": [
+                0,
+                7
+              ],
+              "origin": [
+                -6.9,
+                -1.1,
+                -2.0
+              ],
+              "size": [
+                7.0,
+                3.0,
+                4.0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "left_ulna",
+          "parent": "left_humerus",
+          "offset": [
+            6.5,
+            0.2,
+            0.1
+          ],
+          "flat": false,
+          "cubes": [
+            {
+              "texOffs": [
+                22,
+                0
+              ],
+              "origin": [
+                0.0,
+                -1.5,
+                -1.5
+              ],
+              "size": [
+                9.0,
+                3.0,
+                3.0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "right_ulna",
+          "parent": "right_humerus",
+          "offset": [
+            -6.5,
+            0.2,
+            0.1
+          ],
+          "flat": false,
+          "cubes": [
+            {
+              "texOffs": [
+                22,
+                6
+              ],
+              "origin": [
+                -9.0,
+                -1.5,
+                -1.5
+              ],
+              "size": [
+                9.0,
+                3.0,
+                3.0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "left_carpals",
+          "parent": "left_ulna",
+          "offset": [
+            8.5,
+            0.0,
+            0.0
+          ],
+          "flat": false,
+          "cubes": [
+            {
+              "texOffs": [
+                46,
+                0
+              ],
+              "origin": [
+                0.0,
+                -1.0,
+                -1.0
+              ],
+              "size": [
+                5.0,
+                2.0,
+                2.0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "right_carpals",
+          "parent": "right_ulna",
+          "offset": [
+            -8.5,
+            0.0,
+            0.0
+          ],
+          "flat": false,
+          "cubes": [
+            {
+              "texOffs": [
+                46,
+                4
+              ],
+              "origin": [
+                -5.0,
+                -1.0,
+                -1.0
+              ],
+              "size": [
+                5.0,
+                2.0,
+                2.0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "left_coracoid_feathers",
+          "parent": "left_coracoid",
+          "offset": [
+            0.4,
+            0.0,
+            1.0
+          ],
+          "flat": true,
+          "cubes": [
+            {
+              "texOffs": [
+                6,
+                40
+              ],
+              "origin": [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              "size": [
+                6.0,
+                8.0,
+                1.0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "right_coracoid_feathers",
+          "parent": "right_coracoid",
+          "offset": [
+            -0.4,
+            0.0,
+            1.0
+          ],
+          "flat": true,
+          "cubes": [
+            {
+              "texOffs": [
+                0,
+                40
+              ],
+              "origin": [
+                -6.0,
+                0.0,
+                -1.0
+              ],
+              "size": [
+                6.0,
+                8.0,
+                1.0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "left_tertiary_feathers",
+          "parent": "left_humerus",
+          "offset": [
+            0.0,
+            1.5,
+            1.0
+          ],
+          "flat": true,
+          "cubes": [
+            {
+              "texOffs": [
+                10,
+                14
+              ],
+              "origin": [
+                0.0,
+                0.0,
+                -0.5
+              ],
+              "size": [
+                10.0,
+                14.0,
+                1.0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "right_tertiary_feathers",
+          "parent": "right_humerus",
+          "offset": [
+            0.0,
+            1.5,
+            1.0
+          ],
+          "flat": true,
+          "cubes": [
+            {
+              "texOffs": [
+                0,
+                14
+              ],
+              "origin": [
+                -10.0,
+                0.0,
+                -0.5
+              ],
+              "size": [
+                10.0,
+                14.0,
+                1.0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "left_secondary_feathers",
+          "parent": "left_ulna",
+          "offset": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "flat": true,
+          "cubes": [
+            {
+              "texOffs": [
+                31,
+                14
+              ],
+              "origin": [
+                -2.0,
+                0.0,
+                -0.5
+              ],
+              "size": [
+                11.0,
+                12.0,
+                1.0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "right_secondary_feathers",
+          "parent": "right_ulna",
+          "offset": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "flat": true,
+          "cubes": [
+            {
+              "texOffs": [
+                20,
+                14
+              ],
+              "origin": [
+                -9.0,
+                0.0,
+                -0.5
+              ],
+              "size": [
+                11.0,
+                12.0,
+                1.0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "left_primary_feathers",
+          "parent": "left_carpals",
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "flat": true,
+          "cubes": [
+            {
+              "texOffs": [
+                53,
+                14
+              ],
+              "origin": [
+                0.0,
+                -2.1,
+                -0.5
+              ],
+              "size": [
+                11.0,
+                11.0,
+                1.0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "right_primary_feathers",
+          "parent": "right_carpals",
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "flat": true,
+          "cubes": [
+            {
+              "texOffs": [
+                42,
+                14
+              ],
+              "origin": [
+                -11.0,
+                -2.1,
+                -0.5
+              ],
+              "size": [
+                11.0,
+                11.0,
+                1.0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "insectoid": {
+      "texture_size": [
+        64,
+        64
+      ],
+      "parts": [
+        {
+          "name": "left_wing",
+          "parent": null,
+          "offset": [
+            0.0,
+            2.0,
+            2.5
+          ],
+          "flat": false,
+          "cubes": [
+            {
+              "texOffs": [
+                0,
+                0
+              ],
+              "origin": [
+                0.0,
+                -8.0,
+                0.0
+              ],
+              "size": [
+                19.0,
+                24.0,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "right_wing",
+          "parent": null,
+          "offset": [
+            0.0,
+            2.0,
+            2.5
+          ],
+          "flat": false,
+          "cubes": [
+            {
+              "texOffs": [
+                0,
+                24
+              ],
+              "origin": [
+                -19.0,
+                -8.0,
+                0.0
+              ],
+              "size": [
+                19.0,
+                24.0,
+                0.0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
